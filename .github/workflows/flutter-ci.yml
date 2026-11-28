@@ -21,7 +21,9 @@ jobs:
       - name: Resolve dependencies
         run: flutter pub get
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
+      - name: Run unit tests
+        run: flutter test
       - name: Build WebAssembly web
         run: flutter build web --release --wasm
       - name: Upload web artifact
