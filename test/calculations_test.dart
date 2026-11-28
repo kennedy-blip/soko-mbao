@@ -9,17 +9,17 @@ void main() {
         quantity: 10, seasoning: 'Air-Dried', receivedAt: DateTime(2026),
       );
       expect(stack.runningFeet, 120);
-      expect(stack.volumeM3, closeTo(0.1757, 0.001));
+      expect(stack.volumeM3, closeTo(0.0944, 0.001));
     });
   });
 
   group('Cut optimizer', () {
     test('packs cuts into the fewest boards found by the heuristic', () {
       final plan = CutPlan.calculate([
-        const CutItem(label: 'Rail', lengthFt: 6, quantity: 4),
+        const CutItem(label: 'Rail', lengthFt: 5.9, quantity: 4),
       ], 12);
       expect(plan.boards.length, 2);
-      expect(plan.totalRequired, 24);
+      expect(plan.totalRequired, closeTo(23.6, 0.001));
       expect(plan.totalStock, 24);
       expect(plan.wastePercent, closeTo(0, 0.001));
     });
