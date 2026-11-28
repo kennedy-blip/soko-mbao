@@ -18,6 +18,8 @@ jobs:
           cache: true
       - name: Flutter version
         run: flutter --version
+      - name: Generate Android and web platform runners
+        run: bash scripts/bootstrap-platforms.sh
       - name: Resolve dependencies
         run: flutter pub get
       - name: Analyze

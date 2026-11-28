@@ -2,6 +2,8 @@
 
 Timber-yard inventory, running-foot ledger, cut-list optimizer and dispatch book built with Flutter and Dart.
 
+The Android and web runner folders are generated from Flutter's official templates by `scripts/bootstrap-platforms.sh`; this keeps platform-specific scaffolding aligned with the installed Flutter stable SDK.
+
 ## Requirements
 
 - Flutter stable (3.35+ recommended)
@@ -11,6 +13,7 @@ Timber-yard inventory, running-foot ledger, cut-list optimizer and dispatch book
 ## Run locally
 
 ```bash
+bash scripts/bootstrap-platforms.sh
 flutter pub get
 flutter run -d chrome
 # or
@@ -20,6 +23,7 @@ flutter run
 ## Build web for Vercel
 
 ```bash
+bash scripts/bootstrap-platforms.sh
 flutter pub get
 flutter build web --release --wasm
 ```
@@ -29,6 +33,7 @@ Deploy the repository to Vercel with **Framework Preset: Other**, Build Command 
 ## Build Android APK
 
 ```bash
+bash scripts/bootstrap-platforms.sh
 flutter pub get
 flutter build apk --release
 ```

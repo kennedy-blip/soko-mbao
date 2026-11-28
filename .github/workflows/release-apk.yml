@@ -14,6 +14,7 @@ jobs:
         with:
           channel: stable
           cache: true
+      - run: bash scripts/bootstrap-platforms.sh
       - run: flutter pub get
       - run: flutter build apk --release
       - name: Prepare stable download filename
