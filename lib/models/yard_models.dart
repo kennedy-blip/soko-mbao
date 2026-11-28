@@ -26,7 +26,7 @@ class DispatchOrder {
   final String id, client, reference, summary, status;
   final double total, deposit;
   final DateTime createdAt;
-  double get balance => math.max(0, total - deposit);
+  double get balance => math.max(0.0, total - deposit);
   Map<String, dynamic> toJson() => {'id':id,'client':client,'reference':reference,'summary':summary,'total':total,'deposit':deposit,'status':status,'createdAt':createdAt.toIso8601String()};
   factory DispatchOrder.fromJson(Map<String, dynamic> j) => DispatchOrder(id:j['id'],client:j['client'],reference:j['reference'],summary:j['summary'],total:(j['total'] as num).toDouble(),deposit:(j['deposit'] as num).toDouble(),status:j['status'],createdAt:DateTime.parse(j['createdAt']));
 }
@@ -67,10 +67,10 @@ class CutPlan {
       if (!placed) { boards.add(cut); used.add(cut); }
     }
     final results = <CutBoard>[];
-    for (var i = 0; i < boards.length; i++) { results.add(CutBoard(used[i], math.max(0, stockLengthFt - boards[i]))); }
+    for (var i = 0; i < boards.length; i++) { results.add(CutBoard(used[i], math.max(0.0, stockLengthFt - boards[i]))); }
     final stock = results.length * stockLengthFt;
     final required = cuts.fold<double>(0, (a,b) => a+b);
-    final waste = math.max(0, stock - required);
+    final waste = math.max(0.0, stock - required);
     return CutPlan(boards:results,totalRequired:required,totalStock:stock,waste:waste);
   }
 }
