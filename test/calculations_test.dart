@@ -21,7 +21,7 @@ void main() {
       expect(plan.boards.length, 2);
       expect(plan.totalRequired, closeTo(23.6, 0.001));
       expect(plan.totalStock, 24);
-      expect(plan.wastePercent, closeTo(0, 0.001));
+      expect(plan.wastePercent, closeTo(1.6667, 0.001));
     });
 
     test('reports offcuts for a short cut list', () {
