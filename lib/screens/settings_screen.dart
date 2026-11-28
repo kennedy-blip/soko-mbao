@@ -7,7 +7,7 @@ import '../widgets/glass_panel.dart';
 
 class SettingsScreen extends StatelessWidget {
  const SettingsScreen({super.key,required this.store}); final YardStore store;
- static const apkUrl='https://github.com/kennedy-blip/soko-mbao/releases/latest/download/SokoMbao.apk';
+ static const apkUrl='https://github.com/kennedy-blip/soko-mbao/releases/download/android-latest/SokoMbao.apk';
  @override Widget build(BuildContext context)=>ListView(padding:const EdgeInsets.all(18),children:[
   Text('CONTROL CENTRE',style:Theme.of(context).textTheme.labelMedium?.copyWith(letterSpacing:2,color:Theme.of(context).colorScheme.primary)),const SizedBox(height:5),Text('Yard settings',style:Theme.of(context).textTheme.headlineSmall?.copyWith(fontWeight:FontWeight.w800)),const SizedBox(height:16),
   GlassPanel(child:Column(crossAxisAlignment:CrossAxisAlignment.start,children:[

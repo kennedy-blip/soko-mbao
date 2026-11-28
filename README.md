@@ -35,7 +35,7 @@ flutter build apk --release
 
 APK output: `build/app/outputs/flutter-apk/app-release.apk`.
 
-The Settings screen links to the latest GitHub release asset at `https://github.com/kennedy-blip/soko-mbao/releases/latest/download/SokoMbao.apk`. Tag a version such as `v1.0.0` to trigger the release workflow, which attaches the APK to that release.
+The Settings screen downloads the APK from `https://github.com/kennedy-blip/soko-mbao/releases/download/android-latest/SokoMbao.apk`. Every push to `main` builds the release APK and publishes or updates the `android-latest` prerelease, keeping the in-app download link current.
 
 ## Data and permissions
 
