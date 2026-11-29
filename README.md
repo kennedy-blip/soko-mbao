@@ -4,6 +4,10 @@ Timber-yard inventory, running-foot ledger, cut-list optimizer and dispatch book
 
 The Android and web runner folders are generated from Flutter's official templates by `scripts/bootstrap-platforms.sh`; this keeps platform-specific scaffolding aligned with the installed Flutter stable SDK.
 
+## Documentation
+
+Full documentation lives in the project wiki. The wiki source pages are kept in [`docs/wiki/`](docs/wiki/Home.md) (Home, Getting Started, Architecture, Timber Calculations, Data and Permissions, Deployment, Continuous Integration, Testing).
+
 ## Requirements
 
 - Flutter stable (3.35+ recommended)
